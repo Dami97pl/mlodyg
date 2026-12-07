@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Sortowanie liczb"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:gravity="center">
+    </TextView>
+
+    <TextView
+        android:id="@+id/Instrukcja"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Podaj 10 liczb całkowitych:"
+        android:textSize="16sp">
+    </TextView>
+
+    <EditText
+        android:id="@+id/txtLiczby"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Np. 5, 12, 3, 8, 20, 1, 15, 7, 10, 4"
+        android:inputType="textMultiLine">
+    </EditText>
+
+    <Button
+        android:id="@+id/przyciskSortuj"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Sortuj">
+    </Button>
+
+    <Button
+        android:id="@+id/przyciskWyczysc"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Wyczyść">
+    </Button>
+
+    <TextView
+        android:id="@+id/Wynik"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Wynik sortowania:"
+        android:textSize="18sp"
+        android:textStyle="bold">
+    </TextView>
+
+    <TextView
+        android:id="@+id/Blad"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:textSize="15sp"
+        android:textColor="#D32F2F">
+    </TextView>
+
+</LinearLayout>
